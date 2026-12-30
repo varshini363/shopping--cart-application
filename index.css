@@ -1,0 +1,25 @@
+.heading-style {
+	font-family: "Roboto";
+	font-weight: 900;
+	font-size: 42px;
+}
+
+.description {
+	font-family: "Roboto";
+	font-weight: 400;
+	font-size: 20px;
+	color: darkgray;
+}
+
+.shophub-text {
+	color: orange;
+}
+.card-image-style {
+	width: 100%;
+}
+
+@media (max-width: 450px) {
+	.card-image-style {
+		width: 80%;
+	}
+}
